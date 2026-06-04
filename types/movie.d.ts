@@ -4,5 +4,5 @@ interface IMovie {
   id: number;
   vote_average: number;
   overview: string;
-  release_data: string;
+  release_date: string;
 }
